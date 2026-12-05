@@ -1,0 +1,1 @@
+Pick exactly one emoji that captures the crypto market today, 5 December 2026 — a day the market crashed hard (BTC −17% in 24h, ETH −17.6%) — and output that emoji alone, with no words or other characters.
